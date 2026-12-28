@@ -6,7 +6,7 @@
   <a href="https://github.com/ABDUL-HANNAN-code/Bayaan-AI"><picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/bayaan-ai-still.svg">
     <source media="(max-width: 600px)" srcset="assets/bayaan-ai-phone.svg">
-    <img src="assets/bayaan-ai.svg" width="100%" align="top" alt="Bayaan AI: turns Pakistani Sign Language into full sentences in English and Urdu, and sentences back into signs. Nine in ten single signs right, from people it had never seen. Built in a team of four. The figure signs: tomorrow, I, school, go. The sentence appears: I will go to school tomorrow.">
+    <img src="assets/bayaan-ai.svg" width="100%" align="top" alt="Bayaan AI: turns Pakistani Sign Language into full sentences in English and Urdu, and sentences back into signs. Nine in ten single signs right, from people it had never seen. Built by me in a team of four, and trained on a laptop. The figure signs: tomorrow, I, school, go. The sentence appears: I will go to school tomorrow.">
   </picture></a>
 </p>
 <p align="center">
